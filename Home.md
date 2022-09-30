@@ -53,17 +53,16 @@ In het kort.
 ### Klonen in coArchi
 Je kunt nu in het Collaboration-menu in Archi de repo klonen (de optie met het groene plusje). Er volgt ene popup:
 
-
+![coarchi-control](https://github.com/onderwijsarchitectuur/architectuurontwikkelen/blob/master/coarchi-control.png)
  
-
-
 Hier vul je in:
-1)	URL: Dit is het internetadres van de repo. Dat vind je achter de groene "code" button in Github. Kies de https-versie.
-2)	User Name: Dit mag een random naam zijn, maar niet afwezig
-3)      Password: Hier vul je je Personal Access Token (PAT) van Github in.
+1. URL: Dit is het internetadres van de repo. Dat vind je achter de groene "code" button in Github. Kies de https-versie.
+2. Username: Dit mag een random naam zijn, maar niet afwezig
+3. Password: Hier vul je je Personal Access Token (PAT) van Github in.
 
 ### Wijzigen in Archi
 Nadat de repo is geladen in Archi kun je wijzigingen doorvoeren zoals gebruikelijk in Archi. Sla het model op in de lokale workspace (control-s)
+
 Let op dat er door iemand anders wijzigingen aangebracht kunnen zijn aan hetzelfde model. Mochten daar aanwijzingen voor zijn of duurt het langer dan een dag, voorkom dan verrassingen met:
 * Refresh model
 
