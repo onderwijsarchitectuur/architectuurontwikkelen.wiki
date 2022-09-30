@@ -6,8 +6,9 @@ Dit is een cheatsheet hoe een omgeving kan worden opgezet waarmee gezamenlijk ka
 # Gitflow
 Samenwerken aan hetzelfde architectuurmodel vergt een goede werkafspraken en tooling. Architecten werken in een eigen werkkopie van het collectieve model, de mainline. Als het lokale werk is gedaan, wordt het gemerged met de mainline. Dit basisidee wordt wereldwijd toegepast bij softwareontwikkeling met Git-commando’s. De opzet van de zogenaamde Gitflow kan ingewikkeld worden, onder andere met review en vaststelling vóór opname in de mainline. Maar laten we zo eenvoudig mogelijk beginnen. In deze flow mag iedereen zijn resultaten zelf wegschrijven naar de mainline. Maar, als er een element wordt veranderd en teruggeschreven dat in de tussentijd al is veranderd en teruggeschreven door iemand anders, dan is er een mergeconflict. In dit geval moet de laatste architect kiezen tussen beide versies van het element. Natuurlijk na onderlinge afstemming met de maker van de andere versie.
  
+![Gitflow](https://github.com/onderwijsarchitectuur/architectuurontwikkelen/blob/master/gitflow.png)
 
-Kenmerkend voor deze simpele git-flow is dat A en B het gehele model laden maar alleen nieuwe of gewijzigde (of verwijderde) elementen terugschrijven. Hierdoor wordt het proces efficiënt. 
+Kenmerkend voor deze meest simpele git-flow is dat A en B het gehele model laden maar alleen nieuwe of gewijzigde (of verwijderde) elementen terugschrijven. Hierdoor wordt het proces efficiënt. 
 Niettemin is het aan te raden om mergeconflicten zoveel mogelijk te voorkomen. Dat kan door regelmatig het lokale model te verversen (niet getekend) en door regelmatig het gedane werk te mergen met de mainline.
  
 
