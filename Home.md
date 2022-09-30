@@ -18,54 +18,59 @@ Om vanuit een architectuurtool te kunnen mergen met de mainline is het verder no
 # AMEFF
 Alle Archimate 3 gecertificeerde tools moeten zogenaamde AMEFF bestanden kunnen lezen en schrijven. Dit garandeert portabiliteit. Een AMEFF bestand is platte tekst in de vorm van een XML-bestand. 
 Een AMEFF bestand kan op Github worden geplaatst en daarmee de stabiele versie zijn van architectuurontwikkeling en -beheer. Zo biedt bijvoorbeeld Gemma het aan aan partijen in gmeenteland. Voorbeelden van bruikbare tools:
-•	Sparx Enterprise Architect
-•	Archi (Open Source)
-•	Bizz design
-Weken met AMEFF heeft een aantal nadelen:
-•	Het is kennisintensief
-Het maken van een lokale kloon en terugschrijven van een gewijzigd resultaat vergt een serie commandline commando’s van GIT.
+* Sparx Enterprise Architect
+* Archi (Open Source)
+* Bizz design
 
-•	Het duurt lang.
-Een AMEFF bestand, zeker van het “kernmodel van DUO” , bevat veel elementen. Het inlezen, het opsporen van merge-conflicten, en weer terugschrijven duurt relatief lang.
+Werken met AMEFF heeft een aantal nadelen:
+* Het is kennisintensief
+   
+  Het maken van een lokale kloon en terugschrijven van een gewijzigd resultaat vergt een serie commandline commando’s van GIT.
 
-Wat wel een voordeel is is dat ArchiXL de inhoud van een AMEFF kan publiceren op een Semantische wiki (in de cloud of on-premise). Dat is een betaalde dienst die wordt afgenomen door vrijwel alle referentiearchitecturen van de overheid (NORA, ROSA, HORA…). Als ook een kennismodel is toegevoegd kan dat een elegante ontsluiting opleveren. Bijvoorbeeld: https://hora.surf.nl/index.php/Informatiemodel
+* Het duurt lang.
+
+  Een AMEFF bestand, zeker van het “kernmodel", bevat veel elementen. Het inlezen, het opsporen van merge-conflicten, en weer terugschrijven duurt relatief lang.
+
+Wat wel een voordeel is is dat ArchiXL de inhoud van een AMEFF kan publiceren op een Semantische wiki (in de cloud of on-premise). Dat is een betaalde dienst die wordt afgenomen door vrijwel alle referentiearchitecturen van de overheid (NORA, ROSA, HORA…). Als ook een kennismodel is toegevoegd kan dat een elegante ontsluiting opleveren. Bijvoorbeeld: [HORA bedrijfsobjectenmodel](https://hora.surf.nl/index.php/Informatiemodel)
 
 
 # Archi
 
-De genoemde nadelen bij het vorige punt zijn opgelost in de tool Archi. Archi is populaire open source tool die hier te vinden: https://www.archimatetool.com/download/. Als het bevalt wordt trouwens een donatie gewaardeerd. 
+De genoemde nadelen bij het vorige punt zijn opgelost in de tool Archi. Archi is een populaire open source tool die hier te vinden: [Archi download-pagina](https://www.archimatetool.com/download/). Als het bevalt wordt trouwens een donatie gewaardeerd. 
 
-Archi word “git-friendly’ gemaakt met een extra plugin genaamd coArchi. Dit is ook open source en de code en wiki van coArchi vind je hier: https://github.com/archimatetool/archi-modelrepository-plugin. Op de wiki vind je setup- en configuratie aanwijzingen. 
+Archi word “git-friendly’ gemaakt met een extra plugin genaamd coArchi. Dit is ook open source en de code en wiki van coArchi vind je hier: [coArchi github](https://github.com/archimatetool/archi-modelrepository-plugin). Op de wiki vind je setup- en configuratie aanwijzingen. 
+
 In het kort. 
-1.	Download the coArchi plug-in zip file from the [Archi plugins page](https://www.archimatetool.com/plugins/) 
+1.	Download the coArchi plug-in zip file from the [coArchi plugins page](https://www.archimatetool.com/plugins/) 
 2.	In Archi, select "Manage Plug-ins..." from the main Help menu. From the Plug-ins Manager window, select "Install New..." and select the plug-in file and then, when prompted, allow Archi to restart
 3.	The "Collaboration" menu should now be visible
-4.	Configure coArchi through Archi’s menu Edit/Preferences/Collaboration.
-•	Naam en email
-•	Lokale workspace (default)
-•	Primary password
+4.	Configure coArchi through Archi’s menu Edit/Preferences/Collaboration. At least:
+     * Naam en email
+     * Lokale workspace (default)
+     * Primary password
  
 
-## Klonen in coArchi
-Je kunt nu in het Collaboration-menu in Archi de repo klonen (de optie met het groene plusje):
+### Klonen in coArchi
+Je kunt nu in het Collaboration-menu in Archi de repo klonen (de optie met het groene plusje). Er volgt ene popup:
+
 
  
+
 
 Hier vul je in:
-1)	URL: Dit is het internetadres van de repo. Dat vind je achter de groene button in Github (de https-versie).
- 
+1)	URL: Dit is het internetadres van de repo. Dat vind je achter de groene "code" button in Github. Kies de https-versie.
 2)	User Name: Dit mag een random naam zijn, maar niet afwezig
-3)	Password: Hier vul je je Personal Access Token (PAT) van Github in.
+3)      Password: Hier vul je je Personal Access Token (PAT) van Github in.
 
-## Wijzigen in Archi
+### Wijzigen in Archi
 Nadat de repo is geladen in Archi kun je wijzigingen doorvoeren zoals gebruikelijk in Archi. Sla het model op in de lokale workspace (control-s)
 Let op dat er door iemand anders wijzigingen aangebracht kunnen zijn aan hetzelfde model. Mochten daar aanwijzingen voor zijn of duurt het langer dan een dag, voorkom dan verrassingen met:
-o	Refresh model
+* Refresh model
 
-## Terugschrijven naar Github
+### Terugschrijven naar Github
 Daarna kun je de gewijzigde model terugschrijven in het Collaboration menu:
 
-o	Commit changes
-o	Publish changes
+* Commit changes
+* Publish changes
 
 Mocht er een mergeconfict zijn (zie paragraaf Gitflow), dan toont Archi beide varianten en kan de architect kiezen om de eerdere versie te overrulen met zijn eigen versie of om zijn eigen versie te af te blazen.
